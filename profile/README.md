@@ -1,4 +1,4 @@
-<img src="https://linktea.io/branding/linktea-logo.svg" alt="Linktea Logo" width="120" />
+<img src="https://linktea.io/branding/linktea-logo.svg" alt="Linktea Logo" width="100%" />
 
 # 🌿 Linktea — Your Smart Link-in-Bio Tool for Creators and Professionals
 
